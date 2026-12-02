@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/foorgange/readme-authoring/releases/tag/v1.3.3"><img src="https://img.shields.io/badge/version-v1.3.3-2563eb?style=flat-square&labelColor=555" alt="Version: v1.3.3"></a>
+  <a href="https://github.com/foorgange/readme-authoring/releases/tag/v1.3.4"><img src="https://img.shields.io/badge/version-v1.3.4-2563eb?style=flat-square&labelColor=555" alt="Version: v1.3.4"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-22c55e?style=flat-square&labelColor=555" alt="License: MIT"></a>
   <a href="https://github.com/foorgange/readme-authoring/stargazers"><img src="https://img.shields.io/github/stars/foorgange/readme-authoring?style=flat-square&labelColor=555&color=181717" alt="GitHub Stars"></a>
   <a href="https://github.com/foorgange/readme-authoring/issues"><img src="https://img.shields.io/github/issues/foorgange/readme-authoring?style=flat-square&labelColor=555&color=16a34a" alt="Open Issues"></a>
@@ -172,7 +172,6 @@ readme-authoring/
 ├── LICENSE
 ├── README.md
 ├── README.en.md
-├── REFERENCES.md
 ├── SECURITY.md
 └── SKILL.md
 ```
@@ -198,7 +197,6 @@ git diff --check
 
 - Follow [CONTRIBUTING.md](CONTRIBUTING.md) for changes.
 - Report security issues through [private vulnerability reporting](https://github.com/foorgange/readme-authoring/security/advisories/new).
-- See [REFERENCES.md](REFERENCES.md) for sources and license notes.
 
 ## References
 
@@ -209,8 +207,6 @@ git diff --check
 | [softaworks/agent-toolkit](https://github.com/softaworks/agent-toolkit) | Reader/task classification, minimal template endpoints, section checklist, limitations first |
 | [geekjourneyx/readme-generator](https://github.com/geekjourneyx/readme-generator) | Visual budget, Description/Topics, asset specifications, soft scoring |
 
-See [REFERENCES.md](REFERENCES.md) for full sources and MIT license notes.
-
 <a id="changelog"></a>
 
 ## Changelog
@@ -220,7 +216,8 @@ See [REFERENCES.md](REFERENCES.md) for full sources and MIT license notes.
 
 | Version | Changes |
 |---|---|
-| v1.3.3 | Removed the generic README-layout reference table and kept only skill and engineering references |
+| v1.3.4 | Deleted REFERENCES.md and removed it from the README tree and links |
+| v1.3.3 | Removed the generic README-layout table, keeping only skill and engineering references |
 | v1.3.2 | Added a references section; streamlined SKILL.md, unified hard-gate terminology, and added a reference routing table |
 | v1.3.1 | Reduced README density, merged metadata and maintenance sections, compressed the optional-module table, and collapsed the full directory tree |
 | v1.3.0 | Added fact-source mapping, evidence ledger, soft scorecard, repository metadata guidance, visual budget, GFM callouts, generic audit script, and behavior/trigger evals |

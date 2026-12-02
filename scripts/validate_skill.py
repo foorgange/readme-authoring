@@ -17,7 +17,6 @@ REQUIRED_FILES = (
     "LICENSE",
     "CONTRIBUTING.md",
     "SECURITY.md",
-    "REFERENCES.md",
     "evals/evals.json",
     "scripts/validate_skill.py",
     "scripts/audit_readme.py",

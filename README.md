@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/foorgange/readme-authoring/releases/tag/v1.3.3"><img src="https://img.shields.io/badge/version-v1.3.3-2563eb?style=flat-square&labelColor=555" alt="Version: v1.3.3"></a>
+  <a href="https://github.com/foorgange/readme-authoring/releases/tag/v1.3.4"><img src="https://img.shields.io/badge/version-v1.3.4-2563eb?style=flat-square&labelColor=555" alt="Version: v1.3.4"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-22c55e?style=flat-square&labelColor=555" alt="License: MIT"></a>
   <a href="https://github.com/foorgange/readme-authoring/stargazers"><img src="https://img.shields.io/github/stars/foorgange/readme-authoring?style=flat-square&labelColor=555&color=181717" alt="GitHub Stars"></a>
   <a href="https://github.com/foorgange/readme-authoring/issues"><img src="https://img.shields.io/github/issues/foorgange/readme-authoring?style=flat-square&labelColor=555&color=16a34a" alt="Open Issues"></a>
@@ -172,7 +172,6 @@ readme-authoring/
 ├── LICENSE
 ├── README.md
 ├── README.en.md
-├── REFERENCES.md
 ├── SECURITY.md
 └── SKILL.md
 ```
@@ -198,7 +197,6 @@ git diff --check
 
 - 改进流程见 [CONTRIBUTING.md](CONTRIBUTING.md)。
 - 安全问题请通过 [私有漏洞报告](https://github.com/foorgange/readme-authoring/security/advisories/new) 提交。
-- 参考来源和许可说明见 [REFERENCES.md](REFERENCES.md)。
 
 ## 参考项目
 
@@ -209,8 +207,6 @@ git diff --check
 | [softaworks/agent-toolkit](https://github.com/softaworks/agent-toolkit) | 读者与任务分类、最小模板端点、章节检查表、限制前置 |
 | [geekjourneyx/readme-generator](https://github.com/geekjourneyx/readme-generator) | 视觉预算、Description/Topics、资产规格、软评分 |
 
-完整来源和 MIT 许可说明见 [REFERENCES.md](REFERENCES.md)。
-
 <a id="changelog"></a>
 
 ## 更新日志
@@ -220,6 +216,7 @@ git diff --check
 
 | 版本 | 主要变化 |
 |---|---|
+| v1.3.4 | 删除 REFERENCES.md，并清理 README 目录树和链接 |
 | v1.3.3 | 移除 README 中的通用布局参考表，只保留技能与工程方法参考 |
 | v1.3.2 | README 增加参考项目章节；精简 SKILL.md 规则、统一硬门槛术语并增加参考文件路由 |
 | v1.3.1 | 精简 README 信息密度，合并元信息与维护章节，压缩可选模块表并折叠完整目录树 |
