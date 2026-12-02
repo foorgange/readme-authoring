@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/foorgange/readme-authoring/releases/tag/v1.2.0"><img src="https://img.shields.io/badge/version-v1.2.0-2563eb?style=flat-square&labelColor=555" alt="Version: v1.2.0"></a>
+  <a href="https://github.com/foorgange/readme-authoring/releases/tag/v1.2.1"><img src="https://img.shields.io/badge/version-v1.2.1-2563eb?style=flat-square&labelColor=555" alt="Version: v1.2.1"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-22c55e?style=flat-square&labelColor=555" alt="License: MIT"></a>
   <a href="https://github.com/foorgange/readme-authoring/stargazers"><img src="https://img.shields.io/github/stars/foorgange/readme-authoring?style=flat-square&labelColor=555&color=181717" alt="GitHub Stars"></a>
   <a href="https://github.com/foorgange/readme-authoring/issues"><img src="https://img.shields.io/github/issues/foorgange/readme-authoring?style=flat-square&labelColor=555&color=16a34a" alt="Open Issues"></a>
@@ -34,7 +34,7 @@
 
 `readme-authoring` 是一个事实优先的通用 `SKILL.md` 技能，用于撰写、美化和重构 GitHub README。它先核对版本、许可证、依赖、命令和仓库约束，再组织标题、简介、徽章、图片、多语言和更新日志，避免用空泛文案替代真实信息。
 
-技能适用于开源库、插件、CLI、框架和内部工具。默认使用用户当前常用语言，保持克制；只有用户明确要求时，才增加多语言、赞助商、FAQ、Star History 等模块。
+技能适用于开源库、插件、CLI、框架和内部工具。默认使用用户当前常用语言，保持克制；只有用户明确要求时，才增加多语言、赞助商、FAQ、Star History 等模块。预案不是白名单：未预设的请求按用户意图处理，不强行套模板。
 
 ## 核心功能
 
@@ -46,7 +46,7 @@
 | **多语言切换** | 默认单语言；明确要求时生成原生语言名切换栏 |
 | **图片与模块预案** | logo、截图、演示、赞助商和 Star History 按需处理 |
 | **可维护输出** | 折叠更新日志、相对路径、可复制模板和校验脚本 |
-| **跨 harness 工作流** | 工具不可用时降级，不绑定单一 Agent 环境 |
+| **开放编排** | 优先配合已有 Agent 工作流；未预设场景按意图处理，不强行套模板 |
 
 ## 输入与输出示例
 
@@ -65,6 +65,13 @@
 3. **选择结构**：根据项目类型选择最小、标准或丰富档位。
 4. **起草与资源处理**：使用模板，按预案处理图片和条件模块。
 5. **自检与交付**：检查链接、代码围栏、双语结构、隐私和渲染结果。
+
+## 开放编排
+
+- 未预设的 README 请求不会被拒绝，也不会被强行套入默认结构。
+- 用户已在其他 Agent 流程中处理 README 时，本技能默认补充事实、审查、校验和处理缺口。
+- 只有事实、隐私、用户意图和可执行性是不可妥协的；标题、模块和风格都可以按需调整。
+- 一次性自定义方案不会自动变成新预案，避免规则无限膨胀。
 
 <a id="install"></a>
 
@@ -101,6 +108,8 @@ git clone https://github.com/foorgange/readme-authoring.git ~/.claude/skills/rea
 - “支持中英双语，顶部加语言切换。”
 - “把更新日志改成折叠表格。”
 - “我有赞助商 logo，帮我加一个赞助商区域。”
+- “只审查 README，不要修改文件。”
+- “在现有 Agent 流程中补充 README 校验。”
 
 如果 harness 支持斜杠命令，可以显式调用：
 
@@ -187,6 +196,7 @@ git diff --check
 
 | 版本 | 主要变化 |
 |---|---|
+| v1.2.1 | 增加开放编排与伴随模式；未预设请求按用户意图处理，不强加模板或模块 |
 | v1.2.0 | 重构规则分层、输出契约与三档完整度；去重 references；新增校验脚本、CI、贡献/安全文档和 Issue/PR 模板；README 增加工作流与输入输出示例 |
 | v1.1.3 | 新增 Star History 展示；完善图片类模块总览；仓库定位调整为 README 美化与改写 |
 | v1.1.2 | 修复深色主题 logo 对比度；调整标题、语言切换与 logo 顺序；补充跨 harness 降级规则并修正模板 |

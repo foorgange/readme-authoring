@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/foorgange/readme-authoring/releases/tag/v1.2.0"><img src="https://img.shields.io/badge/version-v1.2.0-2563eb?style=flat-square&labelColor=555" alt="Version: v1.2.0"></a>
+  <a href="https://github.com/foorgange/readme-authoring/releases/tag/v1.2.1"><img src="https://img.shields.io/badge/version-v1.2.1-2563eb?style=flat-square&labelColor=555" alt="Version: v1.2.1"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-22c55e?style=flat-square&labelColor=555" alt="License: MIT"></a>
   <a href="https://github.com/foorgange/readme-authoring/stargazers"><img src="https://img.shields.io/github/stars/foorgange/readme-authoring?style=flat-square&labelColor=555&color=181717" alt="GitHub Stars"></a>
   <a href="https://github.com/foorgange/readme-authoring/issues"><img src="https://img.shields.io/github/issues/foorgange/readme-authoring?style=flat-square&labelColor=555&color=16a34a" alt="Open Issues"></a>
@@ -34,7 +34,7 @@
 
 `readme-authoring` is a fact-first `SKILL.md` for writing, beautifying, and refactoring GitHub README files. It verifies versions, licenses, dependencies, commands, and repository constraints before organizing titles, summaries, badges, images, multilingual navigation, and changelogs.
 
-The skill works for open-source libraries, plugins, CLIs, frameworks, and internal tools. It uses the user's current language by default and stays restrained. Multilingual navigation, sponsors, FAQ, Star History, and other modules are added only when explicitly requested.
+The skill works for open-source libraries, plugins, CLIs, frameworks, and internal tools. It uses the user's current language by default and stays restrained. Multilingual navigation, sponsors, FAQ, Star History, and other modules are added only when explicitly requested. Presets are aids, not a whitelist: unanticipated requests follow the user's intent without forcing a template.
 
 ## Core features
 
@@ -46,7 +46,7 @@ The skill works for open-source libraries, plugins, CLIs, frameworks, and intern
 | **Language switching** | Single language by default; native-name switcher when requested |
 | **Image and module presets** | Handles logos, screenshots, demos, sponsors, and Star History on demand |
 | **Maintainable output** | Collapsed changelog, relative paths, reusable templates, and a validator |
-| **Cross-harness workflow** | Degrades gracefully without binding to one Agent environment |
+| **Open orchestration** | Complements existing Agent workflows and handles unanticipated requests without forcing a template |
 
 ## Input and output examples
 
@@ -65,6 +65,13 @@ The skill works for open-source libraries, plugins, CLIs, frameworks, and intern
 3. **Choose a structure**: Select a minimal, standard, or rich tier for the project type.
 4. **Draft and handle assets**: Use templates and presets for images and conditional modules.
 5. **Review and deliver**: Check links, code fences, bilingual structure, privacy, and rendering.
+
+## Open orchestration
+
+- Unanticipated README requests are accepted without forcing the default structure.
+- When another Agent workflow already handles the README, this skill adds facts, review, validation, and gap filling.
+- Only facts, privacy, user intent, and executability are non-negotiable; headings, modules, and style remain flexible.
+- One-off custom solutions do not automatically become new presets, avoiding rule sprawl.
 
 <a id="install"></a>
 
@@ -101,6 +108,8 @@ The skill triggers automatically for requests such as:
 - “Add Chinese and English versions with a language switcher.”
 - “Move the changelog into a collapsed table.”
 - “I have sponsor logos. Add a sponsor section.”
+- “Review the README without changing files.”
+- “Add README validation to the existing Agent workflow.”
 
 If your harness supports slash commands, invoke it explicitly:
 
@@ -187,6 +196,7 @@ It checks required files, skill frontmatter, Markdown code fences, relative link
 
 | Version | Changes |
 |---|---|
+| v1.2.1 | Added open orchestration and companion mode; unanticipated requests follow user intent without forced templates or modules |
 | v1.2.0 | Reorganized rule tiers, output contract, and completeness levels; deduplicated references; added validator, CI, contribution/security docs, and Issue/PR templates; expanded README workflow and examples |
 | v1.1.3 | Added Star History, an image-module overview, and a clearer README beautification focus |
 | v1.1.2 | Fixed dark-theme logo contrast and header order; added cross-harness fallbacks and corrected templates |
