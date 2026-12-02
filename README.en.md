@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/foorgange/readme-authoring/releases/tag/v1.3.0"><img src="https://img.shields.io/badge/version-v1.3.0-2563eb?style=flat-square&labelColor=555" alt="Version: v1.3.0"></a>
+  <a href="https://github.com/foorgange/readme-authoring/releases/tag/v1.3.1"><img src="https://img.shields.io/badge/version-v1.3.1-2563eb?style=flat-square&labelColor=555" alt="Version: v1.3.1"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-22c55e?style=flat-square&labelColor=555" alt="License: MIT"></a>
   <a href="https://github.com/foorgange/readme-authoring/stargazers"><img src="https://img.shields.io/github/stars/foorgange/readme-authoring?style=flat-square&labelColor=555&color=181717" alt="GitHub Stars"></a>
   <a href="https://github.com/foorgange/readme-authoring/issues"><img src="https://img.shields.io/github/issues/foorgange/readme-authoring?style=flat-square&labelColor=555&color=16a34a" alt="Open Issues"></a>
@@ -22,10 +22,8 @@
 <p align="center">
   <a href="#install">Install</a> ·
   <a href="#usage">Usage</a> ·
-  <a href="#workflow">Workflow</a> ·
   <a href="#audit">Audit</a> ·
   <a href="#presets">Optional modules</a> ·
-  <a href="#validation">Validation</a> ·
   <a href="#changelog">Changelog</a>
 </p>
 
@@ -35,7 +33,7 @@
 
 `readme-authoring` is a fact-first `SKILL.md` for writing, beautifying, refactoring, and auditing GitHub README files. It verifies versions, licenses, dependencies, commands, and repository constraints before organizing titles, summaries, badges, images, multilingual navigation, and changelogs.
 
-The skill works for open-source libraries, plugins, CLIs, frameworks, and internal tools. It uses the user's current language by default and stays restrained. Multilingual navigation, sponsors, FAQ, Star History, and other modules are added only when explicitly requested. Presets are aids, not a whitelist: unanticipated requests follow the user's intent without forcing a template.
+It is not a template generator. It is a README maintenance and quality layer that uses the user's language, complements existing Agent workflows, and handles unanticipated requests without imposing structure, modules, or style.
 
 ## Core features
 
@@ -43,11 +41,11 @@ The skill works for open-source libraries, plugins, CLIs, frameworks, and intern
 |---|---|
 | **Fact-first** | Records sources for key claims and resolves conflicts across metadata, CI, tests, and docs |
 | **Structural refactoring** | Uses minimal, standard, and rich tiers to remove repetition and empty copy |
-| **Header template** | Title, summary, language switcher, logo, badges, and quick links |
-| **Open orchestration** | Complements existing Agent workflows and handles unanticipated requests without forcing a template |
-| **Image and module presets** | Handles logos, screenshots, demos, sponsors, and Star History on demand |
+| **Open orchestration** | Complements existing Agents and handles unanticipated requests without forcing a template |
+| **Bilingual and assets** | Native-name language switching, local images, alt text, sizing, and dark-theme contrast |
+| **Conditional modules** | Sponsors, FAQ, Star History, screenshots, and visual assets only when requested |
 | **Audit and scoring** | Evidence ledger, hard gates, 0/1/2/N/A soft scoring, and read-only mechanical audit |
-| **Maintainable output** | Collapsed changelog, relative paths, bilingual consistency, CI, and behavior evals |
+| **Engineering loop** | Bilingual consistency, CI, behavior evals, trigger evals, and releases |
 
 ## Input and output examples
 
@@ -61,47 +59,31 @@ The skill works for open-source libraries, plugins, CLIs, frameworks, and intern
 
 ## Workflow
 
-1. **Inventory facts**: Read repository files and verify versions, licenses, commands, and constraints.
+1. **Inventory facts**: Verify versions, licenses, commands, constraints, and claim sources.
 2. **Clarify ambiguity**: Ask only about decisions that change the result, with recommended defaults.
 3. **Choose a structure**: Select a minimal, standard, or rich tier for the project type.
 4. **Draft and handle assets**: Use templates and presets for images and conditional modules.
-5. **Review and deliver**: Check links, code fences, bilingual structure, privacy, and rendering.
+5. **Review and deliver**: Check links, fences, bilingual structure, privacy, and rendering.
 
 ## Open orchestration
 
 > [!NOTE]
 > Templates and presets are aids, not a whitelist. Unanticipated requests are accepted without forcing the default structure.
 
-- When another Agent workflow already handles the README, this skill adds facts, review, validation, and gap filling.
+- When another Agent already handles the README, this skill adds facts, review, validation, and gap filling.
 - Only facts, privacy, user intent, and executability are non-negotiable; headings, modules, and style remain flexible.
-- One-off custom solutions do not automatically become new presets, avoiding rule sprawl.
 
 <a id="audit"></a>
 
 ## Audit and scoring
 
-The skill separates quality checks into two layers:
-
-- **Hard gates**: factual sources, privacy, user intent, executable commands, links, and image integrity.
-- **Soft scoring**: positioning, reader path, evidence, structure, images, maintenance status, and language consistency using 0/1/2/N/A.
-
-Scores identify weaknesses; they do not reject unanticipated requests. Read-only reviews prioritize a “README claim / repository evidence / conclusion / recommendation” drift table.
-
-Use the zero-dependency, read-only audit script on any README:
+The skill separates **hard gates** from **soft scoring**. Hard gates protect facts, privacy, links, commands, and image integrity. Soft scoring diagnoses positioning, reader path, evidence, structure, maintenance status, and language consistency. Scores do not reject unanticipated requests.
 
 ```bash
 python scripts/audit_readme.py README.md --json
 ```
 
-See [references/audit-scorecard.md](references/audit-scorecard.md) for the full rubric and [references/before-after-examples.md](references/before-after-examples.md) for examples.
-
-<a id="metadata"></a>
-
-## Repository metadata
-
-When repository-level optimization is requested, the skill can also suggest Description, Topics, Homepage, and social preview values. These suggestions stay out of the README body, and remote updates require confirmation.
-
-See [references/repository-metadata.md](references/repository-metadata.md).
+See the [audit scorecard](references/audit-scorecard.md) and [before/after examples](references/before-after-examples.md). Repository-level optimization can also use the [metadata guide](references/repository-metadata.md) for Description, Topics, Homepage, and social preview suggestions.
 
 <a id="install"></a>
 
@@ -112,8 +94,6 @@ For Claude Code, clone the repository into the user-level skills directory:
 ```bash
 git clone https://github.com/foorgange/readme-authoring.git ~/.claude/skills/readme-authoring
 ```
-
-Other common locations:
 
 | Harness | Skills directory |
 |---|---|
@@ -134,9 +114,7 @@ The skill triggers automatically for requests such as:
 
 - “Write a README for this project.”
 - “This repository homepage is cluttered. Trim it down.”
-- “Add a title, short summary, and badges.”
 - “Add Chinese and English versions with a language switcher.”
-- “Move the changelog into a collapsed table.”
 - “Review the README without changing files.”
 - “Add README validation to the existing Agent workflow.”
 
@@ -152,23 +130,23 @@ Otherwise, say “Use readme-authoring to rewrite this repository's README.” S
 
 ## Optional modules
 
-[references/presets.md](references/presets.md) contains patterns for common conditions and image modules. Display modules such as sponsors, FAQ, and Star History stay out by default; documentation, security, and contribution links appear only when their files exist.
+[references/presets.md](references/presets.md) contains conditional module and image patterns. Display modules stay off by default; policy links appear only when their files exist.
 
 | Module | Trigger | Default treatment |
 |---|---|---|
-| Logo | User provides a logo | Store under `assets/`, use a relative path and fixed dimensions |
-| Visual assets | User requests a cover, feature graphic, or UI showcase | Localize within a 0–2 image budget and check reduced-size readability |
+| Logo / visual assets | User provides assets or requests a UI showcase | Local paths, fixed dimensions, 0–2 image budget, reduced-size review |
 | Sponsors | User provides real sponsors | Local logos, table layout, collapsed when the list is long |
 | FAQ | User asks for common questions | One collapsed block per question |
-| Star History | User asks for a richer page | Star History SVG chart |
-| Screenshot wall | User provides screenshots | Store under `assets/screenshots/`, normalize widths |
-| Demo GIF / video | User provides demo media | Store locally and constrain size to protect page speed |
-| Roadmap | User asks for one | Status table without unconfirmed dates |
-| Benchmarks | User asks for them | Include environment, version, and reproduction command |
-| Security | `SECURITY.md` exists | Link to the file instead of copying it |
-| Contributing | `CONTRIBUTING.md` exists | Link to the file instead of copying it |
+| Star History | User asks for a richer page | Third-party SVG chart for the current repository |
+| Screenshots / demo | User provides screenshots or demo media | Dedicated directory, normalized widths, constrained size |
+| Roadmap / benchmarks | User asks for them | Status table or reproducible data without unconfirmed promises |
+| Repository metadata | User asks for repository-level optimization | Description, Topics, Homepage, and social preview suggestions |
+| Policy links | Corresponding files exist | Short links to `LICENSE`, `SECURITY.md`, and related files |
 
 ## Repository structure
+
+<details>
+<summary>Show full repository structure</summary>
 
 ```text
 readme-authoring/
@@ -199,18 +177,15 @@ readme-authoring/
 └── SKILL.md
 ```
 
-- [SKILL.md](SKILL.md): triggers, workflow, constraints, and output contract.
-- [references/presets.md](references/presets.md): image, visual budget, and conditional module patterns.
-- [references/templates.md](references/templates.md): minimal skeleton, default structure, and copy-ready templates.
-- [references/audit-scorecard.md](references/audit-scorecard.md): evidence ledger, hard gates, and soft scoring.
-- [references/repository-metadata.md](references/repository-metadata.md): Description, Topics, Homepage, and social preview.
-- [evals/evals.json](evals/evals.json): behavior cases and positive/negative trigger queries.
+Key entry points: [SKILL.md](SKILL.md) · [Templates](references/templates.md) · [Presets](references/presets.md) · [Scorecard](references/audit-scorecard.md) · [Evals](evals/evals.json)
+
+</details>
 
 <a id="validation"></a>
 
-## Validation
+## Validation and maintenance
 
-The repository includes two zero-dependency scripts:
+The repository includes two zero-dependency Python scripts:
 
 ```bash
 python scripts/validate_skill.py
@@ -220,8 +195,6 @@ git diff --check
 ```
 
 `validate_skill.py` checks skill structure, links, images, bilingual consistency, changelog versions, and eval data. `audit_readme.py` performs a read-only mechanical audit on any README. GitHub Actions runs the same checks on pushes and pull requests.
-
-## Contributing and security
 
 - Follow [CONTRIBUTING.md](CONTRIBUTING.md) for changes.
 - Report security issues through [private vulnerability reporting](https://github.com/foorgange/readme-authoring/security/advisories/new).
@@ -236,7 +209,8 @@ git diff --check
 
 | Version | Changes |
 |---|---|
-| v1.3.0 | Added fact-source mapping, evidence ledger, soft scorecard, repository metadata guidance, visual budget, GFM callouts, generic audit script, and behavior/trigger evals; rewrote this README with the optimized skill |
+| v1.3.1 | Reduced README density, merged metadata and maintenance sections, compressed the optional-module table, and collapsed the full directory tree |
+| v1.3.0 | Added fact-source mapping, evidence ledger, soft scorecard, repository metadata guidance, visual budget, GFM callouts, generic audit script, and behavior/trigger evals |
 | v1.2.1 | Added open orchestration and companion mode; unanticipated requests follow user intent without forced templates or modules |
 | v1.2.0 | Reorganized rule tiers, output contract, and completeness levels; deduplicated references; added validator, CI, contribution/security docs, and Issue/PR templates |
 | v1.1.3 | Added Star History, an image-module overview, and a clearer README beautification focus |
