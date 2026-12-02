@@ -1,10 +1,14 @@
 # README 模板
 
-模板中的占位符必须替换为仓库事实。徽章颜色只是建议，可以按项目气质调整。
+模板中的占位符必须替换为仓库事实。徽章颜色只是建议，可以按项目气质调整。赞助商、FAQ、Star History、截图墙等模块模板见 `presets.md`，默认不启用。
 
 ## 1. 首屏品牌区
 
 ```markdown
+<p align="center">
+  <img src="assets/logo.svg" width="160" height="48" alt="Project Name">
+</p>
+
 <h1 align="center">Project Name</h1>
 
 <p align="center">一句话说明项目做什么，以及给谁使用。</p>
