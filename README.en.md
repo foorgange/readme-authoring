@@ -1,10 +1,14 @@
-<p align="center">
-  <img src="assets/logo.png" width="320" height="320" alt="readme-authoring logo" style="background:#ffffff;padding:18px;border-radius:24px;">
-</p>
-
 <h1 align="center">readme-authoring</h1>
 
 <p align="center">An Agent Skill for writing and rewriting README files with clear structure and restrained copy.</p>
+
+<p align="center">
+  <a href="README.md">简体中文</a> | <a href="README.en.md">English</a>
+</p>
+
+<p align="center">
+  <img src="assets/logo.png" width="192" height="192" alt="readme-authoring logo">
+</p>
 
 <p align="center">
   <a href="https://github.com/foorgange/readme-authoring"><img src="https://img.shields.io/badge/Skill-readme--authoring-blueviolet?style=flat-square&labelColor=555" alt="Skill: readme-authoring"></a>
@@ -14,10 +18,6 @@
 </p>
 
 <p align="center"><sub>This README was generated with the readme-authoring skill as a working example.</sub></p>
-
-<p align="center">
-  <a href="README.md">简体中文</a> | <a href="README.en.md">English</a>
-</p>
 
 <p align="center">
   <a href="#install">Install</a> ·
@@ -42,7 +42,7 @@ The skill works for open-source libraries, plugins, CLIs, frameworks, and intern
 | **Header template** | Centered title, one-line summary, trusted badges, and quick links |
 | **Language switching** | Single language by default; native-name switcher when requested |
 | **Optional presets** | Sponsors, FAQ, Star History, screenshot walls, and more only when requested |
-| **Local assets** | Stores logos, screenshots, and demo media in dedicated directories with relative paths |
+| **Local assets** | Stores logos, screenshots, and demo media in dedicated directories with relative paths and theme contrast checks |
 | **Collapsed changelog** | Keeps every release in one table |
 | **Clarification and review** | Asks only about decisions that affect the result, then runs a checklist |
 
@@ -50,7 +50,7 @@ The skill works for open-source libraries, plugins, CLIs, frameworks, and intern
 
 ## Install
 
-Clone the repository into the user-level skills directory for your harness:
+For Claude Code, clone the repository into the user-level skills directory:
 
 ```bash
 git clone https://github.com/foorgange/readme-authoring.git ~/.claude/skills/readme-authoring
@@ -95,7 +95,7 @@ The skill reads repository facts first. It asks only when language, audience, st
 - No empty claims such as “powerful,” “all-in-one,” or “next-generation.”
 - The first screen must explain what the project is, who it serves, and how to start.
 - Every badge needs a real data source and alternative text.
-- User-provided images are stored locally by default, not hotlinked.
+- User-provided images are stored locally by default, not hotlinked, and checked for dark-theme contrast.
 - The changelog uses one collapsed table.
 - Optional modules stay out unless requested or supported by repository facts.
 - Private information, local paths, keys, and server details never enter the README.
@@ -104,7 +104,7 @@ The skill reads repository facts first. It asks only when language, audience, st
 
 ## Optional modules
 
-`references/presets.md` contains ready-to-use patterns for common requests. None of them appear by default.
+`references/presets.md` contains patterns for common requests. Display modules such as sponsors, FAQ, and Star History stay out by default; documentation, security, and contribution links appear only when their files exist.
 
 | Module | Trigger | Default treatment |
 |---|---|---|
@@ -123,11 +123,16 @@ The skill reads repository facts first. It asks only when language, audience, st
 
 ```text
 readme-authoring/
-├── SKILL.md
-└── references/
-    ├── presets.md
-    ├── patterns.md
-    └── templates.md
+├── assets/
+│   └── logo.png
+├── references/
+│   ├── presets.md
+│   ├── patterns.md
+│   └── templates.md
+├── LICENSE
+├── README.md
+├── README.en.md
+└── SKILL.md
 ```
 
 - `SKILL.md`: trigger description, workflow, and hard rules.
@@ -144,7 +149,8 @@ readme-authoring/
 
 | Version | Changes |
 |---|---|
-| v1.1.1 | Added a local logo to the header of both README languages |
+| v1.1.2 | Fixed dark-theme logo contrast and header order; added cross-harness fallbacks and corrected templates |
+| v1.1.1 | Added a local logo to both language versions of the README |
 | v1.1.0 | Added optional module presets, local logo rules, sponsor/FAQ/Star History templates, and a bilingual README example |
 | v1.0.0 | Initial release: fact inventory, clarification flow, header template, badge rules, collapsed changelog, and asset handling |
 
@@ -153,3 +159,5 @@ readme-authoring/
 ## License
 
 [MIT](LICENSE)
+
+The logo was provided by the repository owner for this project.

@@ -1,10 +1,14 @@
-<p align="center">
-  <img src="assets/logo.png" width="320" height="320" alt="readme-authoring logo" style="background:#ffffff;padding:18px;border-radius:24px;">
-</p>
-
 <h1 align="center">readme-authoring</h1>
 
 <p align="center">撰写和改写 README 的 Agent Skill，让仓库首页简洁、专业、易扫读。</p>
+
+<p align="center">
+  <a href="README.en.md">English</a> | <a href="README.md">简体中文</a>
+</p>
+
+<p align="center">
+  <img src="assets/logo.png" width="192" height="192" alt="readme-authoring logo">
+</p>
 
 <p align="center">
   <a href="https://github.com/foorgange/readme-authoring"><img src="https://img.shields.io/badge/Skill-readme--authoring-blueviolet?style=flat-square&labelColor=555" alt="Skill: readme-authoring"></a>
@@ -14,10 +18,6 @@
 </p>
 
 <p align="center"><sub>本仓库的 README 由 readme-authoring 技能生成，作为输出示例展示。</sub></p>
-
-<p align="center">
-  <a href="README.en.md">English</a> | <a href="README.md">简体中文</a>
-</p>
 
 <p align="center">
   <a href="#install">安装</a> ·
@@ -42,7 +42,7 @@
 | **首屏模板** | 居中标题、一句话介绍、少量可信徽章和快速入口 |
 | **多语言切换** | 默认单语言；明确要求时生成原生语言名切换栏 |
 | **可选模块预案** | 赞助商、FAQ、Star History、截图墙等按需启用 |
-| **资源本地化** | logo、截图和演示素材保存到专用目录，使用相对路径 |
+| **资源本地化** | logo、截图和演示素材保存到专用目录，使用相对路径并检查主题对比度 |
 | **折叠更新日志** | 所有版本保留在一个表格中 |
 | **澄清与自检** | 只询问影响成稿的问题，交付前逐项检查 |
 
@@ -50,7 +50,7 @@
 
 ## 安装
 
-把仓库克隆到目标 harness 的用户级技能目录：
+以 Claude Code 为例，把仓库克隆到用户级技能目录：
 
 ```bash
 git clone https://github.com/foorgange/readme-authoring.git ~/.claude/skills/readme-authoring
@@ -95,7 +95,7 @@ git clone https://github.com/foorgange/readme-authoring.git ~/.claude/skills/rea
 - 不写“强大”“一站式”“赋能”“极致”等空泛文案。
 - 首屏只回答项目是什么、给谁用、如何开始。
 - 徽章必须有真实数据源和替代文本。
-- 用户提供的图片默认本地化，不使用外链图床。
+- 用户提供的图片默认本地化，不使用外链图床，并检查深色主题对比度。
 - 更新日志统一为一个默认折叠表格。
 - 可选模块默认不加入，只有用户要求或事实明确时才启用。
 - 不公开私人信息、本地路径、密钥或服务器信息。
@@ -104,7 +104,7 @@ git clone https://github.com/foorgange/readme-authoring.git ~/.claude/skills/rea
 
 ## 可选模块
 
-技能在 `references/presets.md` 中预设了常见情况。它们不会默认出现在 README 中。
+技能在 `references/presets.md` 中预设了常见情况。赞助商、FAQ、Star History 等展示模块默认不加入；文档、安全和贡献入口只在对应文件存在时添加。
 
 | 模块 | 触发条件 | 默认处理 |
 |---|---|---|
@@ -123,11 +123,16 @@ git clone https://github.com/foorgange/readme-authoring.git ~/.claude/skills/rea
 
 ```text
 readme-authoring/
-├── SKILL.md
-└── references/
-    ├── presets.md
-    ├── patterns.md
-    └── templates.md
+├── assets/
+│   └── logo.png
+├── references/
+│   ├── presets.md
+│   ├── patterns.md
+│   └── templates.md
+├── LICENSE
+├── README.md
+├── README.en.md
+└── SKILL.md
 ```
 
 - `SKILL.md`：触发描述、工作流和硬性规则。
@@ -144,6 +149,7 @@ readme-authoring/
 
 | 版本 | 主要变化 |
 |---|---|
+| v1.1.2 | 修复深色主题 logo 对比度；调整标题、语言切换与 logo 顺序；补充跨 harness 降级规则并修正模板 |
 | v1.1.1 | 新增本地 logo，并在中英文 README 首屏展示 |
 | v1.1.0 | 新增可选模块预案、logo 本地化规则、赞助商/FAQ/Star History 等模板；README 增加中英双语示例 |
 | v1.0.0 | 首个版本：事实盘点、澄清流程、首屏模板、徽章规范、折叠更新日志与资源管理 |
@@ -153,3 +159,5 @@ readme-authoring/
 ## 许可证
 
 [MIT](LICENSE)
+
+Logo 由仓库所有者提供，仅用于本项目展示。

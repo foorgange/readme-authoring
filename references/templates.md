@@ -5,13 +5,13 @@
 ## 1. 首屏品牌区
 
 ```markdown
-<p align="center">
-  <img src="assets/logo.svg" width="160" height="48" alt="Project Name">
-</p>
-
 <h1 align="center">Project Name</h1>
 
 <p align="center">一句话说明项目做什么，以及给谁使用。</p>
+
+<p align="center">
+  <img src="assets/logo.svg" width="160" height="48" alt="Project Name">
+</p>
 
 <p align="center">
   <a href="RELEASES_URL"><img src="https://img.shields.io/badge/version-1.2.3-2563eb?style=flat-square&labelColor=555" alt="Version: 1.2.3"></a>
@@ -25,6 +25,8 @@
   <a href="CHANGELOG_ANCHOR">Changelog</a>
 </p>
 ```
+
+深色主题下对比不足时，优先把浅色底烘焙进 logo 文件，不使用可能被过滤的行内样式。
 
 如果仓库测试要求第一行必须是 Markdown H1 或包含版本号，保留该约束，例如：
 
@@ -47,6 +49,7 @@
 - 语言名使用该语言的自称，不翻译成当前界面语言。
 - 不使用 emoji、地球图标或图片按钮。
 - 主 README 使用用户指定或确认的默认语言。
+- 语言切换放在标题和一句话简介之后、logo 之前。
 - 各语言文件保持相同章节、命令、链接和锚点。
 - 每种语言都要单独检查版本、许可证、路径和可执行性。
 
@@ -99,7 +102,7 @@ Stars 和 Issues 只用于公开仓库，且必须能通过 GitHub 查询到。
 
 ## 5. 快速开始
 
-```markdown
+````markdown
 ## 快速开始
 
 ### 环境要求
@@ -127,7 +130,7 @@ Stars 和 Issues 只用于公开仓库，且必须能通过 GitHub 查询到。
 ```text
 简短、真实的输出
 ```
-```
+````
 
 命令必须来自真实脚本或包管理器。不要放置多个等价安装方式，除非项目确实需要。
 
