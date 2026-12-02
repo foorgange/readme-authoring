@@ -1,6 +1,6 @@
 <h1 align="center">readme-authoring</h1>
 
-<p align="center">README 美化与改写 Skill，让仓库首页更简洁、专业、易扫读。</p>
+<p align="center">事实优先的 README 美化与重构 Skill，让仓库首页更简洁、专业、易扫读。</p>
 
 <p align="center">
   <a href="README.en.md">English</a> | <a href="README.md">简体中文</a>
@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/foorgange/readme-authoring"><img src="https://img.shields.io/badge/Skill-readme--authoring-blueviolet?style=flat-square&labelColor=555" alt="Skill: readme-authoring"></a>
+  <a href="https://github.com/foorgange/readme-authoring/releases/tag/v1.2.0"><img src="https://img.shields.io/badge/version-v1.2.0-2563eb?style=flat-square&labelColor=555" alt="Version: v1.2.0"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-22c55e?style=flat-square&labelColor=555" alt="License: MIT"></a>
   <a href="https://github.com/foorgange/readme-authoring/stargazers"><img src="https://img.shields.io/github/stars/foorgange/readme-authoring?style=flat-square&labelColor=555&color=181717" alt="GitHub Stars"></a>
   <a href="https://github.com/foorgange/readme-authoring/issues"><img src="https://img.shields.io/github/issues/foorgange/readme-authoring?style=flat-square&labelColor=555&color=16a34a" alt="Open Issues"></a>
@@ -22,7 +22,9 @@
 <p align="center">
   <a href="#install">安装</a> ·
   <a href="#usage">使用</a> ·
+  <a href="#workflow">工作流</a> ·
   <a href="#presets">可选模块</a> ·
+  <a href="#validation">验证</a> ·
   <a href="#changelog">更新日志</a>
 </p>
 
@@ -30,21 +32,39 @@
 
 ## 简介
 
-`readme-authoring` 是一个专注于 README 美化与改写的通用 `SKILL.md` 技能。它先提取项目事实，再重排标题、简介、徽章、图片、多语言和更新日志，让仓库首页更适合快速阅读。
+`readme-authoring` 是一个事实优先的通用 `SKILL.md` 技能，用于撰写、美化和重构 GitHub README。它先核对版本、许可证、依赖、命令和仓库约束，再组织标题、简介、徽章、图片、多语言和更新日志，避免用空泛文案替代真实信息。
 
-技能适用于开源库、插件、CLI、框架和内部工具。默认使用用户当前常用语言；用户明确要求多语言时，生成独立语言文件和顶部点击切换栏。
+技能适用于开源库、插件、CLI、框架和内部工具。默认使用用户当前常用语言，保持克制；只有用户明确要求时，才增加多语言、赞助商、FAQ、Star History 等模块。
 
 ## 核心功能
 
 | 能力 | 说明 |
 |---|---|
 | **事实优先** | 从版本、许可证、依赖和测试中提取真实信息 |
-| **首屏模板** | 居中标题、一句话介绍、少量可信徽章和快速入口 |
+| **结构重构** | 按最小、标准、丰富三档组织章节，删除重复和空泛内容 |
+| **首屏模板** | 标题、简介、语言切换、logo、徽章和快速入口 |
 | **多语言切换** | 默认单语言；明确要求时生成原生语言名切换栏 |
-| **可选模块预案** | 赞助商、FAQ、Star History、截图墙等按需启用 |
-| **资源本地化** | logo、截图和演示素材保存到专用目录，使用相对路径并检查主题对比度 |
-| **折叠更新日志** | 所有版本保留在一个表格中 |
-| **澄清与自检** | 只询问影响成稿的问题，交付前逐项检查 |
+| **图片与模块预案** | logo、截图、演示、赞助商和 Star History 按需处理 |
+| **可维护输出** | 折叠更新日志、相对路径、可复制模板和校验脚本 |
+| **跨 harness 工作流** | 工具不可用时降级，不绑定单一 Agent 环境 |
+
+## 输入与输出示例
+
+| 用户请求 | 技能读取 | 输出变化 |
+|---|---|---|
+| “仓库首页太乱，精简一下。” | README、元数据、许可证、测试约束 | 合并重复章节，保留安装、配置和许可证 |
+| “支持中英双语，顶部加切换。” | 当前语言、文件结构、链接和锚点 | 生成英文 README 和原生语言名切换栏 |
+| “我有赞助商 logo，帮我加一个区域。” | 赞助商事实、logo 文件、链接和披露要求 | 本地化 logo，生成表格或折叠区块 |
+
+<a id="workflow"></a>
+
+## 工作流
+
+1. **盘点事实**：读取仓库文件，确认真实版本、许可证、命令和约束。
+2. **澄清歧义**：只询问会改变成稿的问题，并给出推荐默认值。
+3. **选择结构**：根据项目类型选择最小、标准或丰富档位。
+4. **起草与资源处理**：使用模板，按预案处理图片和条件模块。
+5. **自检与交付**：检查链接、代码围栏、双语结构、隐私和渲染结果。
 
 <a id="install"></a>
 
@@ -56,17 +76,18 @@
 git clone https://github.com/foorgange/readme-authoring.git ~/.claude/skills/readme-authoring
 ```
 
-其他常见目录：
+其他常见位置：
 
 | Harness | 技能目录 |
 |---|---|
+| 通用 Agents 目录 | `~/.agents/skills/` |
 | Claude Code | `~/.claude/skills/` |
 | Codex | `~/.codex/skills/` |
 | Gemini | `~/.gemini/skills/` |
 | OpenCode | `~/.config/opencode/skills/` |
 | ZCode | `~/.zcode/skills/` |
 
-安装后重启 harness，或等待技能目录重新扫描。
+目录位置可能随 harness 版本变化，请以对应官方文档为准。安装后重启 harness，或等待技能目录重新扫描。
 
 <a id="usage"></a>
 
@@ -81,30 +102,21 @@ git clone https://github.com/foorgange/readme-authoring.git ~/.claude/skills/rea
 - “把更新日志改成折叠表格。”
 - “我有赞助商 logo，帮我加一个赞助商区域。”
 
-也可以显式调用：
+如果 harness 支持斜杠命令，可以显式调用：
 
 ```text
 /readme-authoring 为这个项目改写 README
 ```
 
-技能会先读取仓库事实；只有语言、受众、结构或许可证等关键信息不明确时，才会弹窗询问。
+不支持该语法时，直接说“使用 readme-authoring 改写这个仓库的 README”即可。
 
-## 技能规则
-
-- 不使用 emoji。
-- 不写“强大”“一站式”“赋能”“极致”等空泛文案。
-- 首屏只回答项目是什么、给谁用、如何开始。
-- 徽章必须有真实数据源和替代文本。
-- 用户提供的图片默认本地化，不使用外链图床，并检查深色主题对比度。
-- 更新日志统一为一个默认折叠表格。
-- 可选模块默认不加入，只有用户要求或事实明确时才启用。
-- 不公开私人信息、本地路径、密钥或服务器信息。
+完整规则见 [SKILL.md](SKILL.md)。
 
 <a id="presets"></a>
 
 ## 可选模块
 
-技能在 `references/presets.md` 中预设了常见情况。赞助商、FAQ、Star History 等展示模块默认不加入；文档、安全和贡献入口只在对应文件存在时添加。
+技能在 [references/presets.md](references/presets.md) 中预设了常见情况。赞助商、FAQ、Star History 等展示模块默认不加入；文档、安全和贡献入口只在对应文件存在时添加。
 
 | 模块 | 触发条件 | 默认处理 |
 |---|---|---|
@@ -123,22 +135,48 @@ git clone https://github.com/foorgange/readme-authoring.git ~/.claude/skills/rea
 
 ```text
 readme-authoring/
+├── .github/
+│   ├── ISSUE_TEMPLATE/
+│   ├── PULL_REQUEST_TEMPLATE.md
+│   └── workflows/
 ├── assets/
 │   └── logo.png
 ├── references/
 │   ├── presets.md
 │   ├── patterns.md
 │   └── templates.md
+├── scripts/
+│   └── validate_skill.py
+├── CONTRIBUTING.md
 ├── LICENSE
 ├── README.md
 ├── README.en.md
+├── SECURITY.md
 └── SKILL.md
 ```
 
-- `SKILL.md`：触发描述、工作流和硬性规则。
-- `references/presets.md`：logo、赞助商、FAQ、Star History 等可选模块预案。
-- `references/templates.md`：首屏、徽章、多语言、安装、配置和更新日志模板。
-- `references/patterns.md`：Vite、Vue、uv、FastAPI、BiliCaption 和 CC Switch 的公开 README 模式。
+- [SKILL.md](SKILL.md)：触发描述、工作流、约束和输出契约。
+- [references/presets.md](references/presets.md)：图片类和条件模块预案。
+- [references/templates.md](references/templates.md)：默认骨架与可复制模板。
+- [references/patterns.md](references/patterns.md)：Vite、Vue、uv、FastAPI、BiliCaption 和 CC Switch 的结构参考。
+
+<a id="validation"></a>
+
+## 验证
+
+仓库自带零依赖校验脚本：
+
+```bash
+python scripts/validate_skill.py
+git diff --check
+```
+
+脚本检查必需文件、技能 frontmatter、Markdown 代码围栏、相对链接、中文章节与锚点、更新日志版本、emoji、私人路径和 logo 格式。GitHub Actions 会在推送和 Pull Request 时自动运行同一套检查。
+
+## 贡献与安全
+
+- 改进流程见 [CONTRIBUTING.md](CONTRIBUTING.md)。
+- 安全问题请通过 [私有漏洞报告](https://github.com/foorgange/readme-authoring/security/advisories/new) 提交。
 
 <a id="changelog"></a>
 
@@ -149,6 +187,7 @@ readme-authoring/
 
 | 版本 | 主要变化 |
 |---|---|
+| v1.2.0 | 重构规则分层、输出契约与三档完整度；去重 references；新增校验脚本、CI、贡献/安全文档和 Issue/PR 模板；README 增加工作流与输入输出示例 |
 | v1.1.3 | 新增 Star History 展示；完善图片类模块总览；仓库定位调整为 README 美化与改写 |
 | v1.1.2 | 修复深色主题 logo 对比度；调整标题、语言切换与 logo 顺序；补充跨 harness 降级规则并修正模板 |
 | v1.1.1 | 新增本地 logo，并在中英文 README 首屏展示 |
@@ -158,6 +197,8 @@ readme-authoring/
 </details>
 
 ## Star History
+
+可选模块示例：本仓库保留 Star History，展示技能支持的外链动态图表模式。
 
 [![Star History Chart](https://api.star-history.com/svg?repos=foorgange/readme-authoring&type=Date)](https://www.star-history.com/#foorgange/readme-authoring&Date)
 

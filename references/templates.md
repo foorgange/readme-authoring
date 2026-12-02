@@ -1,6 +1,6 @@
 # README 模板
 
-模板中的占位符必须替换为仓库事实。徽章颜色只是建议，可以按项目气质调整。赞助商、FAQ、Star History、截图墙等模块模板见 `presets.md`，默认不启用。
+模板中的占位符必须替换为仓库事实，所有可见文案都要翻译成目标语言。徽章颜色只是建议，可以按项目气质调整。赞助商、FAQ、Star History、截图墙、政策入口等条件模块见 `presets.md`，默认不启用。
 
 ## 1. 首屏品牌区
 
@@ -171,22 +171,6 @@ Stars 和 Issues 只用于公开仓库，且必须能通过 GitHub 查询到。
 - 不写内部琐事、个人部署信息或测试数量。
 - 不再嵌套 `<details>`。
 
-## 8. 文档、贡献与许可证
+## 8. 政策入口
 
-```markdown
-## 文档
-
-- [快速开始](QUICKSTART_URL)
-- [配置说明](CONFIG_URL)
-- [常见问题](FAQ_URL)
-
-## 贡献
-
-请阅读 [贡献指南](CONTRIBUTING_URL) 和 [行为规范](CODE_OF_CONDUCT_URL)。
-
-## 许可证
-
-[LICENSE_NAME](LICENSE_URL)
-```
-
-没有对应文件时不要生成空链接。致谢可以放在许可证之前，用 2–4 条短列表。
+`LICENSE`、`CONTRIBUTING.md`、`SECURITY.md`、`CITATION.cff` 等短链接模板统一见 `presets.md`。只有对应文件真实存在时才添加入口，不在模板中重复维护。

@@ -1,6 +1,6 @@
 <h1 align="center">readme-authoring</h1>
 
-<p align="center">A README beautification and rewriting Skill for cleaner, more professional repository homepages.</p>
+<p align="center">A fact-first README beautification and refactoring Skill for cleaner, more professional repository homepages.</p>
 
 <p align="center">
   <a href="README.md">简体中文</a> | <a href="README.en.md">English</a>
@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/foorgange/readme-authoring"><img src="https://img.shields.io/badge/Skill-readme--authoring-blueviolet?style=flat-square&labelColor=555" alt="Skill: readme-authoring"></a>
+  <a href="https://github.com/foorgange/readme-authoring/releases/tag/v1.2.0"><img src="https://img.shields.io/badge/version-v1.2.0-2563eb?style=flat-square&labelColor=555" alt="Version: v1.2.0"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-22c55e?style=flat-square&labelColor=555" alt="License: MIT"></a>
   <a href="https://github.com/foorgange/readme-authoring/stargazers"><img src="https://img.shields.io/github/stars/foorgange/readme-authoring?style=flat-square&labelColor=555&color=181717" alt="GitHub Stars"></a>
   <a href="https://github.com/foorgange/readme-authoring/issues"><img src="https://img.shields.io/github/issues/foorgange/readme-authoring?style=flat-square&labelColor=555&color=16a34a" alt="Open Issues"></a>
@@ -22,7 +22,9 @@
 <p align="center">
   <a href="#install">Install</a> ·
   <a href="#usage">Usage</a> ·
+  <a href="#workflow">Workflow</a> ·
   <a href="#presets">Optional modules</a> ·
+  <a href="#validation">Validation</a> ·
   <a href="#changelog">Changelog</a>
 </p>
 
@@ -30,21 +32,39 @@
 
 ## Introduction
 
-`readme-authoring` is a portable `SKILL.md` focused on beautifying and rewriting README files. It extracts project facts first, then restructures titles, summaries, badges, images, multilingual navigation, and changelogs so repository homepages are easier to scan.
+`readme-authoring` is a fact-first `SKILL.md` for writing, beautifying, and refactoring GitHub README files. It verifies versions, licenses, dependencies, commands, and repository constraints before organizing titles, summaries, badges, images, multilingual navigation, and changelogs.
 
-The skill works for open-source libraries, plugins, CLIs, frameworks, and internal tools. It uses the user's current language by default. When multiple languages are explicitly requested, it creates separate language files and a native-name language switcher.
+The skill works for open-source libraries, plugins, CLIs, frameworks, and internal tools. It uses the user's current language by default and stays restrained. Multilingual navigation, sponsors, FAQ, Star History, and other modules are added only when explicitly requested.
 
 ## Core features
 
 | Capability | What it does |
 |---|---|
-| **Fact-first** | Extracts version, license, dependencies, and test constraints from the repository |
-| **Header template** | Centered title, one-line summary, trusted badges, and quick links |
+| **Fact-first** | Extracts real versions, licenses, dependencies, and test constraints |
+| **Structural refactoring** | Uses minimal, standard, and rich tiers to remove repetition and empty copy |
+| **Header template** | Title, summary, language switcher, logo, badges, and quick links |
 | **Language switching** | Single language by default; native-name switcher when requested |
-| **Optional presets** | Sponsors, FAQ, Star History, screenshot walls, and more only when requested |
-| **Local assets** | Stores logos, screenshots, and demo media in dedicated directories with relative paths and theme contrast checks |
-| **Collapsed changelog** | Keeps every release in one table |
-| **Clarification and review** | Asks only about decisions that affect the result, then runs a checklist |
+| **Image and module presets** | Handles logos, screenshots, demos, sponsors, and Star History on demand |
+| **Maintainable output** | Collapsed changelog, relative paths, reusable templates, and a validator |
+| **Cross-harness workflow** | Degrades gracefully without binding to one Agent environment |
+
+## Input and output examples
+
+| User request | What the skill reads | Output change |
+|---|---|---|
+| “This homepage is cluttered. Trim it down.” | README, metadata, license, and test constraints | Merges duplicate sections while keeping install, configuration, and license |
+| “Add Chinese and English with a language switcher.” | Current language, file structure, links, and anchors | Creates an English README and a native-name switcher |
+| “I have sponsor logos. Add a sponsor section.” | Sponsor facts, logo files, links, and disclosure requirements | Localizes logos and creates a table or collapsed section |
+
+<a id="workflow"></a>
+
+## Workflow
+
+1. **Inventory facts**: Read repository files and verify versions, licenses, commands, and constraints.
+2. **Clarify ambiguity**: Ask only about decisions that change the result, with recommended defaults.
+3. **Choose a structure**: Select a minimal, standard, or rich tier for the project type.
+4. **Draft and handle assets**: Use templates and presets for images and conditional modules.
+5. **Review and deliver**: Check links, code fences, bilingual structure, privacy, and rendering.
 
 <a id="install"></a>
 
@@ -60,13 +80,14 @@ Other common locations:
 
 | Harness | Skills directory |
 |---|---|
+| Generic Agents directory | `~/.agents/skills/` |
 | Claude Code | `~/.claude/skills/` |
 | Codex | `~/.codex/skills/` |
 | Gemini | `~/.gemini/skills/` |
 | OpenCode | `~/.config/opencode/skills/` |
 | ZCode | `~/.zcode/skills/` |
 
-Restart the harness or wait for its skill scanner to discover the directory.
+Paths may vary by harness version. Check the official documentation, then restart the harness or wait for its skill scanner.
 
 <a id="usage"></a>
 
@@ -81,30 +102,21 @@ The skill triggers automatically for requests such as:
 - “Move the changelog into a collapsed table.”
 - “I have sponsor logos. Add a sponsor section.”
 
-You can also invoke it explicitly:
+If your harness supports slash commands, invoke it explicitly:
 
 ```text
 /readme-authoring Rewrite the README for this project
 ```
 
-The skill reads repository facts first. It asks only when language, audience, structure, license, or another decision would change the result.
+Otherwise, say “Use readme-authoring to rewrite this repository's README.”
 
-## Skill rules
-
-- No emoji.
-- No empty claims such as “powerful,” “all-in-one,” or “next-generation.”
-- The first screen must explain what the project is, who it serves, and how to start.
-- Every badge needs a real data source and alternative text.
-- User-provided images are stored locally by default, not hotlinked, and checked for dark-theme contrast.
-- The changelog uses one collapsed table.
-- Optional modules stay out unless requested or supported by repository facts.
-- Private information, local paths, keys, and server details never enter the README.
+See [SKILL.md](SKILL.md) for the complete rules.
 
 <a id="presets"></a>
 
 ## Optional modules
 
-`references/presets.md` contains patterns for common requests. Display modules such as sponsors, FAQ, and Star History stay out by default; documentation, security, and contribution links appear only when their files exist.
+[references/presets.md](references/presets.md) contains patterns for common requests. Display modules such as sponsors, FAQ, and Star History stay out by default; documentation, security, and contribution links appear only when their files exist.
 
 | Module | Trigger | Default treatment |
 |---|---|---|
@@ -123,22 +135,48 @@ The skill reads repository facts first. It asks only when language, audience, st
 
 ```text
 readme-authoring/
+├── .github/
+│   ├── ISSUE_TEMPLATE/
+│   ├── PULL_REQUEST_TEMPLATE.md
+│   └── workflows/
 ├── assets/
 │   └── logo.png
 ├── references/
 │   ├── presets.md
 │   ├── patterns.md
 │   └── templates.md
+├── scripts/
+│   └── validate_skill.py
+├── CONTRIBUTING.md
 ├── LICENSE
 ├── README.md
 ├── README.en.md
+├── SECURITY.md
 └── SKILL.md
 ```
 
-- `SKILL.md`: trigger description, workflow, and hard rules.
-- `references/presets.md`: optional patterns for logos, sponsors, FAQ, Star History, and more.
-- `references/templates.md`: header, badge, multilingual, installation, configuration, and changelog templates.
-- `references/patterns.md`: patterns from the public READMEs of Vite, Vue, uv, FastAPI, BiliCaption, and CC Switch.
+- [SKILL.md](SKILL.md): triggers, workflow, constraints, and output contract.
+- [references/presets.md](references/presets.md): image and conditional module patterns.
+- [references/templates.md](references/templates.md): default structure and copy-ready templates.
+- [references/patterns.md](references/patterns.md): structural references from Vite, Vue, uv, FastAPI, BiliCaption, and CC Switch.
+
+<a id="validation"></a>
+
+## Validation
+
+The repository includes a zero-dependency validator:
+
+```bash
+python scripts/validate_skill.py
+git diff --check
+```
+
+It checks required files, skill frontmatter, Markdown code fences, relative links, bilingual sections and anchors, changelog versions, emoji, private paths, and logo format. GitHub Actions runs the same checks on pushes and pull requests.
+
+## Contributing and security
+
+- Follow [CONTRIBUTING.md](CONTRIBUTING.md) for changes.
+- Report security issues through [private vulnerability reporting](https://github.com/foorgange/readme-authoring/security/advisories/new).
 
 <a id="changelog"></a>
 
@@ -149,6 +187,7 @@ readme-authoring/
 
 | Version | Changes |
 |---|---|
+| v1.2.0 | Reorganized rule tiers, output contract, and completeness levels; deduplicated references; added validator, CI, contribution/security docs, and Issue/PR templates; expanded README workflow and examples |
 | v1.1.3 | Added Star History, an image-module overview, and a clearer README beautification focus |
 | v1.1.2 | Fixed dark-theme logo contrast and header order; added cross-harness fallbacks and corrected templates |
 | v1.1.1 | Added a local logo to both language versions of the README |
@@ -158,6 +197,8 @@ readme-authoring/
 </details>
 
 ## Star History
+
+Optional module example: this repository keeps Star History to demonstrate the supported external dynamic chart pattern.
 
 [![Star History Chart](https://api.star-history.com/svg?repos=foorgange/readme-authoring&type=Date)](https://www.star-history.com/#foorgange/readme-authoring&Date)
 
