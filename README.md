@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.png" width="320" height="320" alt="readme-authoring logo" style="background:#ffffff;padding:18px;border-radius:24px;">
+</p>
+
 <h1 align="center">readme-authoring</h1>
 
 <p align="center">撰写和改写 README 的 Agent Skill，让仓库首页简洁、专业、易扫读。</p>
@@ -140,6 +144,7 @@ readme-authoring/
 
 | 版本 | 主要变化 |
 |---|---|
+| v1.1.1 | 新增本地 logo，并在中英文 README 首屏展示 |
 | v1.1.0 | 新增可选模块预案、logo 本地化规则、赞助商/FAQ/Star History 等模板；README 增加中英双语示例 |
 | v1.0.0 | 首个版本：事实盘点、澄清流程、首屏模板、徽章规范、折叠更新日志与资源管理 |
 

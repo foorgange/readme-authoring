@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.png" width="320" height="320" alt="readme-authoring logo" style="background:#ffffff;padding:18px;border-radius:24px;">
+</p>
+
 <h1 align="center">readme-authoring</h1>
 
 <p align="center">An Agent Skill for writing and rewriting README files with clear structure and restrained copy.</p>
@@ -140,6 +144,7 @@ readme-authoring/
 
 | Version | Changes |
 |---|---|
+| v1.1.1 | Added a local logo to the header of both README languages |
 | v1.1.0 | Added optional module presets, local logo rules, sponsor/FAQ/Star History templates, and a bilingual README example |
 | v1.0.0 | Initial release: fact inventory, clarification flow, header template, badge rules, collapsed changelog, and asset handling |
 
