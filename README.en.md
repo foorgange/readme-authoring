@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/foorgange/readme-authoring/releases/tag/v1.3.2"><img src="https://img.shields.io/badge/version-v1.3.2-2563eb?style=flat-square&labelColor=555" alt="Version: v1.3.2"></a>
+  <a href="https://github.com/foorgange/readme-authoring/releases/tag/v1.3.3"><img src="https://img.shields.io/badge/version-v1.3.3-2563eb?style=flat-square&labelColor=555" alt="Version: v1.3.3"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-22c55e?style=flat-square&labelColor=555" alt="License: MIT"></a>
   <a href="https://github.com/foorgange/readme-authoring/stargazers"><img src="https://img.shields.io/github/stars/foorgange/readme-authoring?style=flat-square&labelColor=555&color=181717" alt="GitHub Stars"></a>
   <a href="https://github.com/foorgange/readme-authoring/issues"><img src="https://img.shields.io/github/issues/foorgange/readme-authoring?style=flat-square&labelColor=555&color=16a34a" alt="Open Issues"></a>
@@ -202,25 +202,12 @@ git diff --check
 
 ## References
 
-### Skills and engineering methods
-
 | Project | What was referenced |
 |---|---|
 | [github/awesome-copilot](https://github.com/github/awesome-copilot) | Fact-source mapping, shortest reader path, link and image integrity checks |
 | [samber/developer-relations-skills](https://github.com/samber/developer-relations-skills) | Evidence ledger, hard gates and soft scoring, read-only audit, behavior and trigger evals |
 | [softaworks/agent-toolkit](https://github.com/softaworks/agent-toolkit) | Reader/task classification, minimal template endpoints, section checklist, limitations first |
 | [geekjourneyx/readme-generator](https://github.com/geekjourneyx/readme-generator) | Visual budget, Description/Topics, asset specifications, soft scoring |
-
-### README layouts
-
-| Project | What was referenced |
-|---|---|
-| [Vite](https://github.com/vitejs/vite) | Information order for brand area, status badges, and documentation entry |
-| [Vue](https://github.com/vuejs/core) | Grouping links by reader intent |
-| [uv](https://github.com/astral-sh/uv) | Short title, shortest install path, and real output |
-| [FastAPI](https://github.com/fastapi/fastapi) | Complete minimal example and layered documentation |
-| [BiliCaption](https://github.com/OMSociety/astrbot_plugin_bilicaption) | Language switching and plugin-style first screen |
-| [CC Switch](https://github.com/farion1231/cc-switch) | Conditional modules for screenshot walls, collapsed FAQ, sponsors, and Star History |
 
 See [REFERENCES.md](REFERENCES.md) for full sources and MIT license notes.
 
@@ -233,6 +220,7 @@ See [REFERENCES.md](REFERENCES.md) for full sources and MIT license notes.
 
 | Version | Changes |
 |---|---|
+| v1.3.3 | Removed the generic README-layout reference table and kept only skill and engineering references |
 | v1.3.2 | Added a references section; streamlined SKILL.md, unified hard-gate terminology, and added a reference routing table |
 | v1.3.1 | Reduced README density, merged metadata and maintenance sections, compressed the optional-module table, and collapsed the full directory tree |
 | v1.3.0 | Added fact-source mapping, evidence ledger, soft scorecard, repository metadata guidance, visual budget, GFM callouts, generic audit script, and behavior/trigger evals |

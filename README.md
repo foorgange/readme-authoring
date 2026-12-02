@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/foorgange/readme-authoring/releases/tag/v1.3.2"><img src="https://img.shields.io/badge/version-v1.3.2-2563eb?style=flat-square&labelColor=555" alt="Version: v1.3.2"></a>
+  <a href="https://github.com/foorgange/readme-authoring/releases/tag/v1.3.3"><img src="https://img.shields.io/badge/version-v1.3.3-2563eb?style=flat-square&labelColor=555" alt="Version: v1.3.3"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-22c55e?style=flat-square&labelColor=555" alt="License: MIT"></a>
   <a href="https://github.com/foorgange/readme-authoring/stargazers"><img src="https://img.shields.io/github/stars/foorgange/readme-authoring?style=flat-square&labelColor=555&color=181717" alt="GitHub Stars"></a>
   <a href="https://github.com/foorgange/readme-authoring/issues"><img src="https://img.shields.io/github/issues/foorgange/readme-authoring?style=flat-square&labelColor=555&color=16a34a" alt="Open Issues"></a>
@@ -202,25 +202,12 @@ git diff --check
 
 ## 参考项目
 
-### 技能与工程方法
-
 | 项目 | 具体参考内容 |
 |---|---|
 | [github/awesome-copilot](https://github.com/github/awesome-copilot) | 事实来源映射、最短读者路径、链接与图片完整性检查 |
 | [samber/developer-relations-skills](https://github.com/samber/developer-relations-skills) | 证据 ledger、硬门槛与软评分、只读审计、行为与触发评测 |
 | [softaworks/agent-toolkit](https://github.com/softaworks/agent-toolkit) | 读者与任务分类、最小模板端点、章节检查表、限制前置 |
 | [geekjourneyx/readme-generator](https://github.com/geekjourneyx/readme-generator) | 视觉预算、Description/Topics、资产规格、软评分 |
-
-### README 布局
-
-| 项目 | 具体参考内容 |
-|---|---|
-| [Vite](https://github.com/vitejs/vite) | 品牌区、状态徽章和文档入口的信息顺序 |
-| [Vue](https://github.com/vuejs/core) | 按读者意图分组链接 |
-| [uv](https://github.com/astral-sh/uv) | 短标题、最短安装和真实输出 |
-| [FastAPI](https://github.com/fastapi/fastapi) | 完整最小示例和文档分层 |
-| [BiliCaption](https://github.com/OMSociety/astrbot_plugin_bilicaption) | 多语言切换和插件类首屏 |
-| [CC Switch](https://github.com/farion1231/cc-switch) | 截图墙、FAQ 折叠、赞助商和 Star History 的条件模块 |
 
 完整来源和 MIT 许可说明见 [REFERENCES.md](REFERENCES.md)。
 
@@ -233,6 +220,7 @@ git diff --check
 
 | 版本 | 主要变化 |
 |---|---|
+| v1.3.3 | 移除 README 中的通用布局参考表，只保留技能与工程方法参考 |
 | v1.3.2 | README 增加参考项目章节；精简 SKILL.md 规则、统一硬门槛术语并增加参考文件路由 |
 | v1.3.1 | 精简 README 信息密度，合并元信息与维护章节，压缩可选模块表并折叠完整目录树 |
 | v1.3.0 | 新增事实来源映射、证据 ledger、软评分卡、仓库元信息规范、视觉预算、GFM 提示块、通用审计脚本和行为/触发评测 |
