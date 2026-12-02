@@ -24,6 +24,24 @@
 | Star History | 第三方 SVG 服务 | 外链动态图表，仅用户明确要求时启用 |
 | Shields 徽章 | Shields.io | 外链动态徽章，只展示可信数据 |
 
+## 视觉预算与资产规格
+
+视觉内容默认关闭。只有用户要求，或项目确有 UI、演示和品牌素材时才启用。
+
+| 项目类型 | 默认预算 |
+|---|---|
+| 文档、库、CLI | 0–1 张，优先 logo 或真实截图 |
+| UI、桌面应用、Web 项目 | 1–2 张，优先主界面和关键流程 |
+| 用户明确要求丰富展示 | 按请求增加，但仍避免重复信息 |
+
+规则：
+
+- 一张图只表达一个重点；关键信息不能只存在于图片中。
+- 横幅优先 16:9 WebP；截图统一宽度；GIF 控制时长和文件大小。
+- 含文字的图片按语言提供变体，或保持语言中性。
+- 生成后缩小检查可读性，重新打开文件确认没有损坏。
+- 不强制使用 Image Gen、不固定电影感风格，也不把两张图当成交付门槛。
+
 ## Logo 与品牌图片
 
 用户提供 logo 时，默认执行：
@@ -281,6 +299,35 @@ Get the latest build from [Releases](https://github.com/OWNER/REPO/releases/late
 
 If you use this project in research, please cite the paper listed in [CITATION.cff](CITATION.cff).
 ```
+
+## 维护状态
+
+项目状态会影响读者是否采用。只有仓库证据明确时添加入口：
+
+```markdown
+> 项目状态： actively maintained / maintenance-only / deprecated。
+> 依据：最新发布、维护者声明或仓库公告。
+```
+
+不写未确认的“长期维护”承诺；停止维护时说明替代项目或迁移建议。
+
+## 定位与替代方案
+
+用户要求突出差异化或项目已有明确比较材料时，可加入简短定位：
+
+```markdown
+## 适用场景
+
+适合：...
+不适合：...
+替代方案：...（在...情况下）
+```
+
+比较必须基于事实和来源，不贬低其他项目，不写无法验证的性能排名。
+
+## 仓库元信息
+
+用户要求仓库级优化时，读取 `repository-metadata.md`，按需提供 Description、Topics、Homepage 和社交预览建议。更新远程元信息前必须确认。
 
 ## 模块组合建议
 

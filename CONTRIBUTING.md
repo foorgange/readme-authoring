@@ -15,11 +15,16 @@
 | 文件 | 职责 |
 |---|---|
 | `SKILL.md` | 触发描述、工作流、硬性规则和交付标准 |
-| `references/presets.md` | 可选模块与图片类模块预案 |
+| `references/presets.md` | 可选模块、视觉预算与图片类模块预案 |
 | `references/templates.md` | 可复制的 Markdown 模板 |
 | `references/patterns.md` | 公开 README 的结构参考 |
+| `references/audit-scorecard.md` | 证据 ledger、硬门槛和软评分 |
+| `references/repository-metadata.md` | Description、Topics、Homepage 和社交预览 |
+| `references/before-after-examples.md` | 常见改写场景的前后示例 |
+| `evals/evals.json` | 行为用例与正负触发查询 |
 | `README.md` / `README.en.md` | 技能介绍与使用示例 |
-| `scripts/validate_skill.py` | 仓库结构、链接、双语和图片校验 |
+| `scripts/validate_skill.py` | 仓库结构、链接、双语、图片和评测数据校验 |
+| `scripts/audit_readme.py` | 任意 README 的只读机械审计 |
 
 ## 验证
 
@@ -27,6 +32,7 @@
 
 ```bash
 python scripts/validate_skill.py
+python scripts/audit_readme.py README.md --json
 git diff --check
 ```
 
@@ -39,11 +45,13 @@ git diff --check
 
 ## 行为验证
 
-修改规则后，至少用以下三类请求做一次人工验证：
+修改规则后，至少用以下三类请求做一次人工验证，并同步检查 `evals/evals.json` 是否覆盖：
 
 1. 新建：为一个虚构 CLI 生成标准 README，检查事实提取、安装和示例。
 2. 精简：把一份冗长 README 改成标准结构，检查是否删除重复和空泛文案。
 3. 条件模块：明确要求双语、logo 或 FAQ，检查切换、资源路径和折叠行为。
+4. 开放编排：提出未预设请求，确认不会拒绝或强加模板。
+5. 伴随与只读：确认不接管正文、不修改文件，只输出证据和校验结果。
 
 ## 发布
 
