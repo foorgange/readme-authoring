@@ -1,6 +1,6 @@
 <h1 align="center">readme-authoring</h1>
 
-<p align="center">撰写和改写 README 的 Agent Skill，让仓库首页简洁、专业、易扫读。</p>
+<p align="center">README 美化与改写 Skill，让仓库首页更简洁、专业、易扫读。</p>
 
 <p align="center">
   <a href="README.en.md">English</a> | <a href="README.md">简体中文</a>
@@ -30,7 +30,7 @@
 
 ## 简介
 
-`readme-authoring` 是一个通用的 `SKILL.md` 技能，用于撰写、改写和精简 GitHub README。它先提取项目事实，再组织标题、简介、徽章、安装、配置和更新日志，避免用空泛文案替代真实信息。
+`readme-authoring` 是一个专注于 README 美化与改写的通用 `SKILL.md` 技能。它先提取项目事实，再重排标题、简介、徽章、图片、多语言和更新日志，让仓库首页更适合快速阅读。
 
 技能适用于开源库、插件、CLI、框架和内部工具。默认使用用户当前常用语言；用户明确要求多语言时，生成独立语言文件和顶部点击切换栏。
 
@@ -149,12 +149,17 @@ readme-authoring/
 
 | 版本 | 主要变化 |
 |---|---|
+| v1.1.3 | 新增 Star History 展示；完善图片类模块总览；仓库定位调整为 README 美化与改写 |
 | v1.1.2 | 修复深色主题 logo 对比度；调整标题、语言切换与 logo 顺序；补充跨 harness 降级规则并修正模板 |
 | v1.1.1 | 新增本地 logo，并在中英文 README 首屏展示 |
 | v1.1.0 | 新增可选模块预案、logo 本地化规则、赞助商/FAQ/Star History 等模板；README 增加中英双语示例 |
 | v1.0.0 | 首个版本：事实盘点、澄清流程、首屏模板、徽章规范、折叠更新日志与资源管理 |
 
 </details>
+
+## Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=foorgange/readme-authoring&type=Date)](https://www.star-history.com/#foorgange/readme-authoring&Date)
 
 ## 许可证
 

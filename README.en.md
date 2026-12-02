@@ -1,6 +1,6 @@
 <h1 align="center">readme-authoring</h1>
 
-<p align="center">An Agent Skill for writing and rewriting README files with clear structure and restrained copy.</p>
+<p align="center">A README beautification and rewriting Skill for cleaner, more professional repository homepages.</p>
 
 <p align="center">
   <a href="README.md">简体中文</a> | <a href="README.en.md">English</a>
@@ -30,7 +30,7 @@
 
 ## Introduction
 
-`readme-authoring` is a portable `SKILL.md` for writing, rewriting, and trimming GitHub README files. It extracts project facts first, then organizes the title, summary, badges, installation, configuration, and changelog without replacing evidence with promotional copy.
+`readme-authoring` is a portable `SKILL.md` focused on beautifying and rewriting README files. It extracts project facts first, then restructures titles, summaries, badges, images, multilingual navigation, and changelogs so repository homepages are easier to scan.
 
 The skill works for open-source libraries, plugins, CLIs, frameworks, and internal tools. It uses the user's current language by default. When multiple languages are explicitly requested, it creates separate language files and a native-name language switcher.
 
@@ -149,12 +149,17 @@ readme-authoring/
 
 | Version | Changes |
 |---|---|
+| v1.1.3 | Added Star History, an image-module overview, and a clearer README beautification focus |
 | v1.1.2 | Fixed dark-theme logo contrast and header order; added cross-harness fallbacks and corrected templates |
 | v1.1.1 | Added a local logo to both language versions of the README |
 | v1.1.0 | Added optional module presets, local logo rules, sponsor/FAQ/Star History templates, and a bilingual README example |
 | v1.0.0 | Initial release: fact inventory, clarification flow, header template, badge rules, collapsed changelog, and asset handling |
 
 </details>
+
+## Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=foorgange/readme-authoring&type=Date)](https://www.star-history.com/#foorgange/readme-authoring&Date)
 
 ## License
 
