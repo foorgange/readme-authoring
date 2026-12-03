@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/foorgange/readme-authoring/releases/tag/v1.3.4"><img src="https://img.shields.io/badge/version-v1.3.4-2563eb?style=flat-square&labelColor=555" alt="Version: v1.3.4"></a>
+  <a href="https://github.com/foorgange/readme-authoring/releases/tag/v1.3.5"><img src="https://img.shields.io/badge/version-v1.3.5-2563eb?style=flat-square&labelColor=555" alt="Version: v1.3.5"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-22c55e?style=flat-square&labelColor=555" alt="License: MIT"></a>
   <a href="https://github.com/foorgange/readme-authoring/stargazers"><img src="https://img.shields.io/github/stars/foorgange/readme-authoring?style=flat-square&labelColor=555&color=181717" alt="GitHub Stars"></a>
   <a href="https://github.com/foorgange/readme-authoring/issues"><img src="https://img.shields.io/github/issues/foorgange/readme-authoring?style=flat-square&labelColor=555&color=16a34a" alt="Open Issues"></a>
@@ -216,6 +216,7 @@ git diff --check
 
 | 版本 | 主要变化 |
 |---|---|
+| v1.3.5 | 新增品牌区对齐规则：短标题与简介可居中，正文和密集技术内容保持左对齐 |
 | v1.3.4 | 删除 REFERENCES.md，并清理 README 目录树和链接 |
 | v1.3.3 | 移除 README 中的通用布局参考表，只保留技能与工程方法参考 |
 | v1.3.2 | README 增加参考项目章节；精简 SKILL.md 规则、统一硬门槛术语并增加参考文件路由 |

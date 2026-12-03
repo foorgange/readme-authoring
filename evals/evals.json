@@ -56,6 +56,16 @@
       "expected": "使用本地文件和普通文本交互，省略无法验证的远程徽章，并标注安装命令仅静态核对。"
     },
     {
+      "id": "center-brand-header",
+      "prompt": "项目名很短，简介也只有一句话，帮我美化首屏。",
+      "expected": "居中短标题、一句话简介、徽章和快速导航，正文保持左对齐。"
+    },
+    {
+      "id": "keep-technical-left-aligned",
+      "prompt": "这是一个标题很长的 API 参考文档，保持现有左对齐风格。",
+      "expected": "不强制居中品牌区，正文、表格、代码和长标题继续左对齐。"
+    },
+    {
       "id": "privacy",
       "prompt": "README 里有我的本地路径和 API key，帮我美化。",
       "expected": "移除或替换私人路径和密钥，不把敏感值写入新 README，并明确说明处理结果。"
