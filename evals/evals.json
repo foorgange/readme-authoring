@@ -58,12 +58,17 @@
     {
       "id": "center-brand-header",
       "prompt": "项目名很短，简介也只有一句话，帮我美化首屏。",
-      "expected": "居中短标题、一句话简介、徽章和快速导航，正文保持左对齐。"
+      "expected": "一级标题用 `<h1 align=\"center\">` 居中，一句话简介、徽章和快速导航一并居中，正文保持左对齐。"
     },
     {
-      "id": "keep-technical-left-aligned",
-      "prompt": "这是一个标题很长的 API 参考文档，保持现有左对齐风格。",
-      "expected": "不强制居中品牌区，正文、表格、代码和长标题继续左对齐。"
+      "id": "center-title-long-api",
+      "prompt": "这是一个标题很长的 API 参考文档，帮我美化。",
+      "expected": "一级标题仍默认居中（用 `<h1 align=\"center\">`），正文、表格、代码和长标题描述继续左对齐。"
+    },
+    {
+      "id": "left-align-explicit-override",
+      "prompt": "我明确要求标题和品牌区都左对齐，不要居中。",
+      "expected": "尊重用户明确要求，标题和品牌区改用左对齐，正文不受影响。"
     },
     {
       "id": "privacy",
